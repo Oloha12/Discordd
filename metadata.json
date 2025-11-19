@@ -1,0 +1,8 @@
+{
+  "name": "Discordia",
+  "description": "Знакомое приложение для чата с голосовой и видеосвязью, а также интеграцией ИИ.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

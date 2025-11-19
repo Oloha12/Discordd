@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discordia - Общайтесь свободно</title>
+    <meta name="description" content="Ваше место для общения с сообществами и друзьями.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              discord: {
+                dark: '#1e1f22',
+                light: '#2b2d31',
+                lighter: '#313338',
+                highlight: '#3f4147',
+                blurple: '#5865F2',
+                green: '#23a559',
+                red: '#da373c',
+                text: '#dbdee1',
+                header: '#f2f3f5',
+                divider: '#111214'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom Scrollbar to match Discord */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+        background-color: #2b2d31;
+      }
+      ::-webkit-scrollbar-track {
+        border-radius: 4px;
+        background-color: #2b2d31;
+      }
+      ::-webkit-scrollbar-thumb {
+        border-radius: 4px;
+        background-color: #1a1b1e;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-discord-dark text-discord-text h-full overflow-hidden selection:bg-discord-blurple selection:text-white">
+    <div id="root" class="h-full w-full"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
